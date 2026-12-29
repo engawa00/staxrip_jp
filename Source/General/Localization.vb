@@ -809,6 +809,10 @@ Namespace Global.StaxRip
             Dict("Delay") = "遅延 (ms)"
             Dict("Gain") = "ゲイン"
             Dict("Normalize") = "ノーマライズ"
+            Dict("Audio Tracks") = "音声トラック数"
+            Dict("Take over Stream Name if profile is empty") = "プロファイルが空の場合にストリーム名を引き継ぐ"
+            Dict("Take over Default flag") = "Default フラグを引き継ぐ"
+            Dict("Take over Forced flag") = "Forced フラグを引き継ぐ"
         End Sub
 
         ''' <summary>

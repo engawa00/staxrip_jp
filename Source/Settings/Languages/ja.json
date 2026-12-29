@@ -373,5 +373,9 @@
   "Language": "言語",
   "Delay": "遅延 (ms)",
   "Gain": "ゲイン",
-  "Normalize": "ノーマライズ"
+  "Normalize": "ノーマライズ",
+  "Audio Tracks": "音声トラック数",
+  "Take over Stream Name if profile is empty": "プロファイルが空の場合にストリーム名を引き継ぐ",
+  "Take over Default flag": "Default フラグを引き継ぐ",
+  "Take over Forced flag": "Forced フラグを引き継ぐ"
 }

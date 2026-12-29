@@ -1,4 +1,4 @@
-[Console]::OutputEncoding = [System.Text.Encoding]::UTF8
+﻿[Console]::OutputEncoding = [System.Text.Encoding]::UTF8
 $ErrorActionPreference = "Stop"
 
 Write-Host "=====================================================" -ForegroundColor Cyan
@@ -154,7 +154,11 @@ try {
         @{ Key = "Job"; Expected = "ジョブ" },
         @{ Key = "Duration"; Expected = "所要時間" },
         @{ Key = "Add Audio Track"; Expected = "音声トラックを追加" },
-        @{ Key = "Audio Streams"; Expected = "音声ストリーム" }
+        @{ Key = "Audio Streams"; Expected = "音声ストリーム" },
+        @{ Key = "Audio Tracks"; Expected = "音声トラック数" },
+        @{ Key = "Take over Stream Name if profile is empty"; Expected = "プロファイルが空の場合にストリーム名を引き継ぐ" },
+        @{ Key = "Take over Default flag"; Expected = "Default フラグを引き継ぐ" },
+        @{ Key = "Take over Forced flag"; Expected = "Forced フラグを引き継ぐ" }
     )
 
     foreach ($c in $checks) {
